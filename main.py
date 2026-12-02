@@ -1,12 +1,4 @@
 
-from pathlib import Path
-import re, subprocess, json, os, textwrap
-
-path = Path("/mnt/data/SRT_plus_million_design.html")
-html = path.read_text(encoding="utf-8")
-
-# Add a workspace entry to the main navigation.
-html = html.replace(
     '<a href="#profile">پروفایل</a>',
     '<a href="#profile">پروفایل</a><a href="#workspace">میزکار</a>'
 )
